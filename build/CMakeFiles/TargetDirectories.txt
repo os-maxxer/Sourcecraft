@@ -1,0 +1,3 @@
+/workspaces/Sourcecraft/build/CMakeFiles/sourcecraft.dir
+/workspaces/Sourcecraft/build/CMakeFiles/edit_cache.dir
+/workspaces/Sourcecraft/build/CMakeFiles/rebuild_cache.dir

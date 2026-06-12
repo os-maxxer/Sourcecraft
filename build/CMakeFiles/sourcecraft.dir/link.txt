@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/sourcecraft.dir/src/main.cpp.o CMakeFiles/sourcecraft.dir/src/app.cpp.o CMakeFiles/sourcecraft.dir/src/renderer.cpp.o CMakeFiles/sourcecraft.dir/src/ui.cpp.o CMakeFiles/sourcecraft.dir/src/world.cpp.o CMakeFiles/sourcecraft.dir/src/world_io.cpp.o CMakeFiles/sourcecraft.dir/src/mesher.cpp.o -o sourcecraft  -lSDL2 -lSDL2_ttf -lSDL2 -lGL -lSDL2_ttf -lGL 
